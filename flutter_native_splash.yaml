@@ -1,0 +1,13 @@
+flutter_native_splash:
+
+  color: "#202020"  ##====================================[REQUIRED]==========
+  background_image: "assets/images/bg.png" #========[REQUIRED]============
+  image: assets/images/islami_logo.png
+  branding: assets/images/Group 29.png
+  fullscreen: true                # default false
+
+  android_12:
+    # background color
+    color: "#FFFFFF"
+    image: assets/images/islami_logo.png
+    branding: assets/images/Group 29.png
